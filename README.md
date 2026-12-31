@@ -16,3 +16,33 @@ SafePay is a Java program that checks simulated UPI payment streams for suspicio
 * Rolling Peak Monitoring: Uses a monotonic deque (a double-ended queue kept in order) to track the highest payment amount in a moving window per account in amortized O(n) time.
 
 By comparing slow brute-force checks against these faster algorithms on larger batches of data, SafePay shows how choosing the right data structures makes real-time fraud detection fast and practical.
+
+#### Project Structure
+
+```text
+DSA-1_SafePay/
+├── src/                # Java source files (.java)
+├── bin/                # Compiled bytecode (.class, ignored by Git)
+├── data/               # Sample datasets / input files
+├── docs/               # Documentation, diagrams, and reports
+├── .vscode/
+│   └── settings.json   # Configures src/ as source and bin/ as output
+├── .gitignore          # Excludes .class files and build/IDE artifacts
+└── README.md
+```
+
+#### Compile & Run
+
+```powershell
+# Compile all .java files in src/ into bin/
+javac -d bin src/*.java
+
+# Run (replace Main with your entry-point class name)
+java -cp bin Main
+```
+
+If you organize code into subpackages inside `src/`, compile recursively:
+
+```powershell
+javac -d bin (Get-ChildItem -Recurse -Filter *.java src).FullName
+```

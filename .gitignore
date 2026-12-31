@@ -1,0 +1,27 @@
+# Compiled Java class files
+*.class
+bin/*
+!bin/.gitkeep
+
+# Java package archives
+*.jar
+*.war
+*.ear
+
+# Crash logs & temporary files
+*.log
+hs_err_pid*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files (keep shared .vscode/settings.json)
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
