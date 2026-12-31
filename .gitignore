@@ -1,8 +1,3 @@
-# Compiled Java class files
-*.class
-bin/*
-!bin/.gitkeep
-
 # Java package archives
 *.jar
 *.war
